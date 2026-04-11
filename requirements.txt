@@ -1,0 +1,25 @@
+# MQTT Communication
+paho-mqtt>=1.6.1
+
+# Encryption
+cryptography>=41.0.0
+
+# Machine Learning
+numpy>=1.26.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Blockchain (Hyperledger Fabric)
+# Note: hfc-fabric-sdk-py may not be available via pip
+# Install manually or use file-based fallback
+# hfc-fabric-sdk-py>=0.9.0
+grpcio>=1.59.0
+protobuf>=4.25.0
+
+# Web Dashboard
+Flask>=3.0.0
+Werkzeug>=3.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
