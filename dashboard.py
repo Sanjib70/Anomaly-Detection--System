@@ -8,7 +8,7 @@ import os
 import asyncio
 from flask import Flask, render_template, jsonify
 try:
-    from query import BlockchainQuery
+    from Backend.query import BlockchainQuery
 except ImportError:
     print("Warning: Could not import BlockchainQuery. Dashboard may not function properly.")
     BlockchainQuery = None

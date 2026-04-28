@@ -14,7 +14,7 @@ import os
 # ================== CONFIGURATION ==================
 
 # IP of the Mac host running Mosquitto
-MQTT_BROKER = "172.20.198.119"      # change if the Mac's IP changes
+MQTT_BROKER = "127.0.0.1"      # change if the Mac's IP changes
 MQTT_PORT = 1883                   # must match Mosquitto listener
 MQTT_TOPIC = "sensor/data"
 

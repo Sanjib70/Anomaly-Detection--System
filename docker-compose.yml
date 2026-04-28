@@ -11,7 +11,19 @@ services:
       - mosquitto_log:/mosquitto/log
     restart: unless-stopped
 
+  couchdb:
+    image: couchdb:latest
+    container_name: couchdb
+    ports:
+      - "5984:5984"
+    environment:
+      - COUCHDB_USER=admin
+      - COUCHDB_PASSWORD=admin123
+    volumes:
+      - couchdb_data:/opt/couchdb/data
+    restart: unless-stopped
+
 volumes:
   mosquitto_data:
   mosquitto_log:
-
+  couchdb_data:
